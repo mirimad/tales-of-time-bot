@@ -1,0 +1,119 @@
+{
+  "hotels": {
+    "egypt": [
+      {
+        "id": "hotel-egypt-1",
+        "name": "Marriott Mena House",
+        "location": "Giza, Cairo",
+        "stars": 5,
+        "rating": 4.8,
+        "reviewCount": 2341,
+        "pricePerNight": 289,
+        "amenities": ["Pool", "Spa", "Gym", "Restaurant", "WiFi", "Pyramid View"],
+        "highlights": ["Direct Pyramid views", "Historic palace", "Award-winning spa"],
+        "roomType": "Deluxe Garden View"
+      },
+      {
+        "id": "hotel-egypt-2",
+        "name": "Steigenberger El Tahrir",
+        "location": "Downtown Cairo",
+        "stars": 4,
+        "rating": 4.5,
+        "reviewCount": 1876,
+        "pricePerNight": 145,
+        "amenities": ["Pool", "Restaurant", "Bar", "WiFi", "Shuttle"],
+        "highlights": ["Central location", "Rooftop pool", "Near Museum"],
+        "roomType": "Superior City View"
+      },
+      {
+        "id": "hotel-egypt-3",
+        "name": "Sofitel Winter Palace",
+        "location": "Luxor",
+        "stars": 5,
+        "rating": 4.7,
+        "reviewCount": 1654,
+        "pricePerNight": 245,
+        "amenities": ["Pool", "Gardens", "Spa", "Restaurants", "Tennis"],
+        "highlights": ["Victorian elegance", "Nile views", "Historic landmark"],
+        "roomType": "Luxury Nile View"
+      }
+    ],
+    "jordan": [
+      {
+        "id": "hotel-jordan-1",
+        "name": "Mövenpick Resort Petra",
+        "location": "Petra",
+        "stars": 5,
+        "rating": 4.7,
+        "reviewCount": 1987,
+        "pricePerNight": 215,
+        "amenities": ["Pool", "Spa", "Restaurant", "WiFi", "Garden"],
+        "highlights": ["Steps from Petra", "Traditional architecture", "Excellent dining"],
+        "roomType": "Superior Room"
+      },
+      {
+        "id": "hotel-jordan-2",
+        "name": "Kempinski Hotel Amman",
+        "location": "Amman",
+        "stars": 5,
+        "rating": 4.8,
+        "reviewCount": 2156,
+        "pricePerNight": 195,
+        "amenities": ["Pool", "Spa", "Gym", "Restaurants", "Lounge"],
+        "highlights": ["City views", "Luxury amenities", "Central location"],
+        "roomType": "Deluxe Room"
+      },
+      {
+        "id": "hotel-jordan-3",
+        "name": "Wadi Rum Night Camp",
+        "location": "Wadi Rum",
+        "stars": 4,
+        "rating": 4.9,
+        "reviewCount": 876,
+        "pricePerNight": 175,
+        "amenities": ["Private Tent", "Stargazing", "Dinner", "Desert Tours"],
+        "highlights": ["Martian landscape", "Under the stars", "Bedouin experience"],
+        "roomType": "Luxury Bubble Tent"
+      }
+    ],
+    "bali": [
+      {
+        "id": "hotel-bali-1",
+        "name": "Four Seasons at Sayan",
+        "location": "Ubud",
+        "stars": 5,
+        "rating": 4.9,
+        "reviewCount": 1543,
+        "pricePerNight": 650,
+        "amenities": ["Infinity Pool", "Spa", "Yoga", "Fine Dining", "Rice Views"],
+        "highlights": ["Ayung River valley", "World-class spa", "Iconic lotus pond"],
+        "roomType": "Valley View Suite"
+      },
+      {
+        "id": "hotel-bali-2",
+        "name": "Alila Seminyak",
+        "location": "Seminyak",
+        "stars": 5,
+        "rating": 4.7,
+        "reviewCount": 2087,
+        "pricePerNight": 285,
+        "amenities": ["Beach", "Pool", "Spa", "Restaurant", "Bar"],
+        "highlights": ["Beachfront", "Contemporary design", "Beach club"],
+        "roomType": "Deluxe Ocean View"
+      },
+      {
+        "id": "hotel-bali-3",
+        "name": "Hanging Gardens of Bali",
+        "location": "Ubud",
+        "stars": 5,
+        "rating": 4.8,
+        "reviewCount": 1234,
+        "pricePerNight": 495,
+        "amenities": ["Dual Infinity Pools", "Spa", "Restaurant", "Yoga"],
+        "highlights": ["Iconic pools", "Jungle setting", "Award-winning"],
+        "roomType": "Riverside Villa"
+      }
+    ]
+  }
+}
+

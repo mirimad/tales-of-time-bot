@@ -1,0 +1,26 @@
+{
+  "countries": [
+    {
+      "code": "egypt",
+      "name": "Egypt",
+      "emoji": "🏛️",
+      "description": "Land of Pharaohs",
+      "highlights": ["Pyramids of Giza", "Nile River", "Luxor Temples"]
+    },
+    {
+      "code": "jordan",
+      "name": "Jordan",
+      "emoji": "🏜️",
+      "description": "Ancient Wonders",
+      "highlights": ["Petra", "Wadi Rum", "Dead Sea"]
+    },
+    {
+      "code": "bali",
+      "name": "Bali",
+      "emoji": "🌴",
+      "description": "Island Paradise",
+      "highlights": ["Rice Terraces", "Temples", "Beaches"]
+    }
+  ]
+}
+

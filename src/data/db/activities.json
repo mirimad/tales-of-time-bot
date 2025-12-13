@@ -1,0 +1,126 @@
+{
+  "categories": [
+    { "id": "adventure", "name": "Adventure", "emoji": "🏔️" },
+    { "id": "culture", "name": "Culture", "emoji": "🏛️" },
+    { "id": "nature", "name": "Nature", "emoji": "🌿" },
+    { "id": "relaxation", "name": "Relaxation", "emoji": "🧘" },
+    { "id": "food", "name": "Food & Drink", "emoji": "🍽️" }
+  ],
+  "activities": {
+    "egypt": [
+      {
+        "id": "activity-egypt-1",
+        "title": "Sunrise Pyramid Tour & Camel Ride",
+        "category": "culture",
+        "duration": "4 hours",
+        "price": 75,
+        "rating": 4.8,
+        "reviewCount": 1243,
+        "description": "Experience pyramids at sunrise with a camel ride.",
+        "highlights": ["Sunrise at Giza", "Camel ride", "Skip-the-line"],
+        "included": ["Hotel pickup", "Entry fees", "Camel ride", "Water", "Guide"]
+      },
+      {
+        "id": "activity-egypt-2",
+        "title": "Nile Dinner Cruise",
+        "category": "food",
+        "duration": "3 hours",
+        "price": 55,
+        "rating": 4.5,
+        "reviewCount": 876,
+        "description": "Buffet dinner with belly dancing show.",
+        "highlights": ["Open buffet", "Live entertainment", "Cairo skyline"],
+        "included": ["Dinner", "Soft drinks", "Entertainment", "Transfer"]
+      },
+      {
+        "id": "activity-egypt-3",
+        "title": "Hot Air Balloon over Luxor",
+        "category": "adventure",
+        "duration": "3 hours",
+        "price": 120,
+        "rating": 4.9,
+        "reviewCount": 987,
+        "description": "Soar over Valley of the Kings at sunrise.",
+        "highlights": ["Sunrise flight", "Valley views", "Certificate"],
+        "included": ["Hotel pickup", "Refreshments", "45-min flight", "Certificate"]
+      }
+    ],
+    "jordan": [
+      {
+        "id": "activity-jordan-1",
+        "title": "Petra Full Day Tour",
+        "category": "culture",
+        "duration": "8 hours",
+        "price": 95,
+        "rating": 4.9,
+        "reviewCount": 2134,
+        "description": "Complete Petra with Treasury and Monastery.",
+        "highlights": ["Expert guide", "Treasury", "Monastery hike"],
+        "included": ["Entry ticket", "Guide", "Lunch", "Water"]
+      },
+      {
+        "id": "activity-jordan-2",
+        "title": "Wadi Rum Jeep Safari",
+        "category": "adventure",
+        "duration": "6 hours",
+        "price": 85,
+        "rating": 4.8,
+        "reviewCount": 1654,
+        "description": "4x4 desert tour with stargazing.",
+        "highlights": ["4x4 tour", "Rock formations", "Stargazing"],
+        "included": ["Jeep tour", "Bedouin tea", "Stargazing"]
+      },
+      {
+        "id": "activity-jordan-3",
+        "title": "Dead Sea Spa Experience",
+        "category": "relaxation",
+        "duration": "4 hours",
+        "price": 65,
+        "rating": 4.6,
+        "reviewCount": 987,
+        "description": "Float in mineral waters with mud treatment.",
+        "highlights": ["Floating", "Mud treatment", "Lunch"],
+        "included": ["Resort access", "Towels", "Mud", "Lunch"]
+      }
+    ],
+    "bali": [
+      {
+        "id": "activity-bali-1",
+        "title": "Mount Batur Sunrise Trek",
+        "category": "adventure",
+        "duration": "8 hours",
+        "price": 55,
+        "rating": 4.8,
+        "reviewCount": 3421,
+        "description": "Pre-dawn hike for spectacular sunrise.",
+        "highlights": ["Volcanic sunrise", "Summit breakfast", "Lake views"],
+        "included": ["Hotel pickup", "Guide", "Flashlight", "Breakfast"]
+      },
+      {
+        "id": "activity-bali-2",
+        "title": "Uluwatu Temple & Kecak Dance",
+        "category": "culture",
+        "duration": "5 hours",
+        "price": 40,
+        "rating": 4.9,
+        "reviewCount": 1987,
+        "description": "Clifftop sunset and fire dance.",
+        "highlights": ["Clifftop sunset", "Kecak dance", "Temple visit"],
+        "included": ["Entry fees", "Dance ticket", "Sarong", "Transport"]
+      },
+      {
+        "id": "activity-bali-3",
+        "title": "Ayung River Rafting",
+        "category": "adventure",
+        "duration": "5 hours",
+        "price": 50,
+        "rating": 4.6,
+        "reviewCount": 1654,
+        "description": "Rapids through jungle scenery.",
+        "highlights": ["Class II-III rapids", "Jungle", "Waterfalls"],
+        "included": ["Equipment", "Guide", "Lunch", "Insurance"]
+      }
+    ]
+  }
+}
+

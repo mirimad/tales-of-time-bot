@@ -1,0 +1,100 @@
+{
+  "airlines": [
+    { "code": "PK", "name": "PIA", "logo": "🇵🇰" },
+    { "code": "EK", "name": "Emirates", "logo": "🇦🇪" },
+    { "code": "QR", "name": "Qatar Airways", "logo": "🇶🇦" },
+    { "code": "RJ", "name": "Royal Jordanian", "logo": "🇯🇴" },
+    { "code": "MS", "name": "EgyptAir", "logo": "🇪🇬" },
+    { "code": "AI", "name": "Air India", "logo": "🇮🇳" },
+    { "code": "6E", "name": "IndiGo", "logo": "🇮🇳" },
+    { "code": "SQ", "name": "Singapore Airlines", "logo": "🇸🇬" },
+    { "code": "GA", "name": "Garuda Indonesia", "logo": "🇮🇩" },
+    { "code": "FZ", "name": "flydubai", "logo": "🇦🇪" }
+  ],
+  "routes": {
+    "DXB-CAI": [
+      { "id": "dxb-cai-1", "airline": "Emirates", "airlineCode": "EK", "flightNumber": "EK923", "departure": { "city": "Dubai", "code": "DXB", "time": "09:15" }, "arrival": { "city": "Cairo", "code": "CAI", "time": "11:45" }, "duration": "4h 30m", "stops": 0, "price": 320, "class": "economy", "seatsLeft": 12, "baggage": "2x 23kg" },
+      { "id": "dxb-cai-2", "airline": "flydubai", "airlineCode": "FZ", "flightNumber": "FZ1701", "departure": { "city": "Dubai", "code": "DXB", "time": "14:30" }, "arrival": { "city": "Cairo", "code": "CAI", "time": "17:00" }, "duration": "4h 30m", "stops": 0, "price": 245, "class": "economy", "seatsLeft": 8, "baggage": "1x 20kg" }
+    ],
+    "DXB-AMM": [
+      { "id": "dxb-amm-1", "airline": "Emirates", "airlineCode": "EK", "flightNumber": "EK901", "departure": { "city": "Dubai", "code": "DXB", "time": "08:00" }, "arrival": { "city": "Amman", "code": "AMM", "time": "10:15" }, "duration": "3h 15m", "stops": 0, "price": 280, "class": "economy", "seatsLeft": 15, "baggage": "2x 23kg" },
+      { "id": "dxb-amm-2", "airline": "Royal Jordanian", "airlineCode": "RJ", "flightNumber": "RJ113", "departure": { "city": "Dubai", "code": "DXB", "time": "16:45" }, "arrival": { "city": "Amman", "code": "AMM", "time": "19:00" }, "duration": "3h 15m", "stops": 0, "price": 265, "class": "economy", "seatsLeft": 10, "baggage": "2x 23kg" }
+    ],
+    "DXB-DPS": [
+      { "id": "dxb-dps-1", "airline": "Emirates", "airlineCode": "EK", "flightNumber": "EK398", "departure": { "city": "Dubai", "code": "DXB", "time": "03:15" }, "arrival": { "city": "Denpasar", "code": "DPS", "time": "17:30" }, "duration": "9h 15m", "stops": 0, "price": 520, "class": "economy", "seatsLeft": 6, "baggage": "2x 23kg" },
+      { "id": "dxb-dps-2", "airline": "Garuda Indonesia", "airlineCode": "GA", "flightNumber": "GA855", "departure": { "city": "Dubai", "code": "DXB", "time": "22:00" }, "arrival": { "city": "Denpasar", "code": "DPS", "time": "14:30" }, "duration": "11h 30m", "stops": 1, "stopDetails": "Jakarta (CGK)", "price": 445, "class": "economy", "baggage": "1x 23kg" }
+    ],
+    "KHI-CAI": [
+      { "id": "khi-cai-1", "airline": "Emirates", "airlineCode": "EK", "flightNumber": "EK603", "departure": { "city": "Karachi", "code": "KHI", "time": "04:15" }, "arrival": { "city": "Cairo", "code": "CAI", "time": "11:30" }, "duration": "9h 15m", "stops": 1, "stopDetails": "Dubai (DXB)", "price": 485, "class": "economy", "seatsLeft": 8, "baggage": "2x 23kg" },
+      { "id": "khi-cai-2", "airline": "Qatar Airways", "airlineCode": "QR", "flightNumber": "QR601", "departure": { "city": "Karachi", "code": "KHI", "time": "02:30" }, "arrival": { "city": "Cairo", "code": "CAI", "time": "10:45" }, "duration": "10h 15m", "stops": 1, "stopDetails": "Doha (DOH)", "price": 445, "class": "economy", "seatsLeft": 12, "baggage": "2x 30kg" }
+    ],
+    "KHI-AMM": [
+      { "id": "khi-amm-1", "airline": "Qatar Airways", "airlineCode": "QR", "flightNumber": "QR601", "departure": { "city": "Karachi", "code": "KHI", "time": "02:30" }, "arrival": { "city": "Amman", "code": "AMM", "time": "09:15" }, "duration": "8h 45m", "stops": 1, "stopDetails": "Doha (DOH)", "price": 420, "class": "economy", "seatsLeft": 10, "baggage": "2x 30kg" },
+      { "id": "khi-amm-2", "airline": "Emirates", "airlineCode": "EK", "flightNumber": "EK603", "departure": { "city": "Karachi", "code": "KHI", "time": "04:15" }, "arrival": { "city": "Amman", "code": "AMM", "time": "10:30" }, "duration": "8h 15m", "stops": 1, "stopDetails": "Dubai (DXB)", "price": 455, "class": "economy", "seatsLeft": 6, "baggage": "2x 23kg" }
+    ],
+    "KHI-DPS": [
+      { "id": "khi-dps-1", "airline": "Singapore Airlines", "airlineCode": "SQ", "flightNumber": "SQ423", "departure": { "city": "Karachi", "code": "KHI", "time": "01:30" }, "arrival": { "city": "Denpasar", "code": "DPS", "time": "18:45" }, "duration": "13h 15m", "stops": 1, "stopDetails": "Singapore (SIN)", "price": 680, "class": "economy", "seatsLeft": 5, "baggage": "2x 23kg" },
+      { "id": "khi-dps-2", "airline": "Emirates", "airlineCode": "EK", "flightNumber": "EK603", "departure": { "city": "Karachi", "code": "KHI", "time": "04:15" }, "arrival": { "city": "Denpasar", "code": "DPS", "time": "21:30" }, "duration": "14h 15m", "stops": 1, "stopDetails": "Dubai (DXB)", "price": 620, "class": "economy", "baggage": "2x 23kg" }
+    ],
+    "ISB-CAI": [
+      { "id": "isb-cai-1", "airline": "Emirates", "airlineCode": "EK", "flightNumber": "EK615", "departure": { "city": "Islamabad", "code": "ISB", "time": "03:45" }, "arrival": { "city": "Cairo", "code": "CAI", "time": "11:00" }, "duration": "9h 15m", "stops": 1, "stopDetails": "Dubai (DXB)", "price": 510, "class": "economy", "seatsLeft": 9, "baggage": "2x 23kg" },
+      { "id": "isb-cai-2", "airline": "Qatar Airways", "airlineCode": "QR", "flightNumber": "QR633", "departure": { "city": "Islamabad", "code": "ISB", "time": "01:15" }, "arrival": { "city": "Cairo", "code": "CAI", "time": "10:30" }, "duration": "11h 15m", "stops": 1, "stopDetails": "Doha (DOH)", "price": 465, "class": "economy", "baggage": "2x 30kg" }
+    ],
+    "ISB-AMM": [
+      { "id": "isb-amm-1", "airline": "Qatar Airways", "airlineCode": "QR", "flightNumber": "QR633", "departure": { "city": "Islamabad", "code": "ISB", "time": "01:15" }, "arrival": { "city": "Amman", "code": "AMM", "time": "08:45" }, "duration": "9h 30m", "stops": 1, "stopDetails": "Doha (DOH)", "price": 435, "class": "economy", "seatsLeft": 11, "baggage": "2x 30kg" },
+      { "id": "isb-amm-2", "airline": "PIA", "airlineCode": "PK", "flightNumber": "PK785", "departure": { "city": "Islamabad", "code": "ISB", "time": "08:00" }, "arrival": { "city": "Amman", "code": "AMM", "time": "12:30" }, "duration": "6h 30m", "stops": 0, "price": 380, "class": "economy", "seatsLeft": 15, "baggage": "2x 23kg" }
+    ],
+    "ISB-DPS": [
+      { "id": "isb-dps-1", "airline": "Singapore Airlines", "airlineCode": "SQ", "flightNumber": "SQ489", "departure": { "city": "Islamabad", "code": "ISB", "time": "02:00" }, "arrival": { "city": "Denpasar", "code": "DPS", "time": "19:15" }, "duration": "13h 15m", "stops": 1, "stopDetails": "Singapore (SIN)", "price": 710, "class": "economy", "seatsLeft": 4, "baggage": "2x 23kg" },
+      { "id": "isb-dps-2", "airline": "Emirates", "airlineCode": "EK", "flightNumber": "EK615", "departure": { "city": "Islamabad", "code": "ISB", "time": "03:45" }, "arrival": { "city": "Denpasar", "code": "DPS", "time": "21:00" }, "duration": "14h 15m", "stops": 1, "stopDetails": "Dubai (DXB)", "price": 645, "class": "economy", "baggage": "2x 23kg" }
+    ],
+    "LHE-CAI": [
+      { "id": "lhe-cai-1", "airline": "Emirates", "airlineCode": "EK", "flightNumber": "EK623", "departure": { "city": "Lahore", "code": "LHE", "time": "04:30" }, "arrival": { "city": "Cairo", "code": "CAI", "time": "11:45" }, "duration": "9h 15m", "stops": 1, "stopDetails": "Dubai (DXB)", "price": 495, "class": "economy", "seatsLeft": 7, "baggage": "2x 23kg" },
+      { "id": "lhe-cai-2", "airline": "Qatar Airways", "airlineCode": "QR", "flightNumber": "QR621", "departure": { "city": "Lahore", "code": "LHE", "time": "02:00" }, "arrival": { "city": "Cairo", "code": "CAI", "time": "11:15" }, "duration": "11h 15m", "stops": 1, "stopDetails": "Doha (DOH)", "price": 455, "class": "economy", "baggage": "2x 30kg" }
+    ],
+    "LHE-AMM": [
+      { "id": "lhe-amm-1", "airline": "Qatar Airways", "airlineCode": "QR", "flightNumber": "QR621", "departure": { "city": "Lahore", "code": "LHE", "time": "02:00" }, "arrival": { "city": "Amman", "code": "AMM", "time": "09:30" }, "duration": "9h 30m", "stops": 1, "stopDetails": "Doha (DOH)", "price": 425, "class": "economy", "seatsLeft": 13, "baggage": "2x 30kg" },
+      { "id": "lhe-amm-2", "airline": "Emirates", "airlineCode": "EK", "flightNumber": "EK623", "departure": { "city": "Lahore", "code": "LHE", "time": "04:30" }, "arrival": { "city": "Amman", "code": "AMM", "time": "10:45" }, "duration": "8h 15m", "stops": 1, "stopDetails": "Dubai (DXB)", "price": 465, "class": "economy", "seatsLeft": 5, "baggage": "2x 23kg" }
+    ],
+    "LHE-DPS": [
+      { "id": "lhe-dps-1", "airline": "Singapore Airlines", "airlineCode": "SQ", "flightNumber": "SQ445", "departure": { "city": "Lahore", "code": "LHE", "time": "01:45" }, "arrival": { "city": "Denpasar", "code": "DPS", "time": "19:00" }, "duration": "13h 15m", "stops": 1, "stopDetails": "Singapore (SIN)", "price": 695, "class": "economy", "seatsLeft": 6, "baggage": "2x 23kg" },
+      { "id": "lhe-dps-2", "airline": "Emirates", "airlineCode": "EK", "flightNumber": "EK623", "departure": { "city": "Lahore", "code": "LHE", "time": "04:30" }, "arrival": { "city": "Denpasar", "code": "DPS", "time": "21:45" }, "duration": "14h 15m", "stops": 1, "stopDetails": "Dubai (DXB)", "price": 630, "class": "economy", "baggage": "2x 23kg" }
+    ],
+    "DEL-CAI": [
+      { "id": "del-cai-1", "airline": "Air India", "airlineCode": "AI", "flightNumber": "AI995", "departure": { "city": "Delhi", "code": "DEL", "time": "03:30" }, "arrival": { "city": "Cairo", "code": "CAI", "time": "08:45" }, "duration": "7h 15m", "stops": 0, "price": 420, "class": "economy", "seatsLeft": 10, "baggage": "2x 23kg" },
+      { "id": "del-cai-2", "airline": "Emirates", "airlineCode": "EK", "flightNumber": "EK511", "departure": { "city": "Delhi", "code": "DEL", "time": "04:00" }, "arrival": { "city": "Cairo", "code": "CAI", "time": "11:15" }, "duration": "9h 15m", "stops": 1, "stopDetails": "Dubai (DXB)", "price": 385, "class": "economy", "seatsLeft": 14, "baggage": "2x 23kg" }
+    ],
+    "DEL-AMM": [
+      { "id": "del-amm-1", "airline": "Air India", "airlineCode": "AI", "flightNumber": "AI113", "departure": { "city": "Delhi", "code": "DEL", "time": "02:15" }, "arrival": { "city": "Amman", "code": "AMM", "time": "06:30" }, "duration": "6h 15m", "stops": 0, "price": 365, "class": "economy", "seatsLeft": 18, "baggage": "2x 23kg" },
+      { "id": "del-amm-2", "airline": "Emirates", "airlineCode": "EK", "flightNumber": "EK511", "departure": { "city": "Delhi", "code": "DEL", "time": "04:00" }, "arrival": { "city": "Amman", "code": "AMM", "time": "10:15" }, "duration": "8h 15m", "stops": 1, "stopDetails": "Dubai (DXB)", "price": 345, "class": "economy", "baggage": "2x 23kg" }
+    ],
+    "DEL-DPS": [
+      { "id": "del-dps-1", "airline": "IndiGo", "airlineCode": "6E", "flightNumber": "6E1895", "departure": { "city": "Delhi", "code": "DEL", "time": "06:15" }, "arrival": { "city": "Denpasar", "code": "DPS", "time": "16:30" }, "duration": "8h 15m", "stops": 0, "price": 380, "class": "economy", "seatsLeft": 8, "baggage": "1x 15kg" },
+      { "id": "del-dps-2", "airline": "Singapore Airlines", "airlineCode": "SQ", "flightNumber": "SQ403", "departure": { "city": "Delhi", "code": "DEL", "time": "01:30" }, "arrival": { "city": "Denpasar", "code": "DPS", "time": "15:45" }, "duration": "10h 15m", "stops": 1, "stopDetails": "Singapore (SIN)", "price": 520, "class": "economy", "seatsLeft": 5, "baggage": "2x 23kg" }
+    ],
+    "BOM-CAI": [
+      { "id": "bom-cai-1", "airline": "Emirates", "airlineCode": "EK", "flightNumber": "EK501", "departure": { "city": "Mumbai", "code": "BOM", "time": "04:15" }, "arrival": { "city": "Cairo", "code": "CAI", "time": "11:30" }, "duration": "9h 15m", "stops": 1, "stopDetails": "Dubai (DXB)", "price": 395, "class": "economy", "seatsLeft": 11, "baggage": "2x 23kg" },
+      { "id": "bom-cai-2", "airline": "EgyptAir", "airlineCode": "MS", "flightNumber": "MS962", "departure": { "city": "Mumbai", "code": "BOM", "time": "02:30" }, "arrival": { "city": "Cairo", "code": "CAI", "time": "07:45" }, "duration": "7h 15m", "stops": 0, "price": 445, "class": "economy", "seatsLeft": 6, "baggage": "2x 23kg" }
+    ],
+    "BOM-AMM": [
+      { "id": "bom-amm-1", "airline": "Air India", "airlineCode": "AI", "flightNumber": "AI143", "departure": { "city": "Mumbai", "code": "BOM", "time": "01:45" }, "arrival": { "city": "Amman", "code": "AMM", "time": "05:30" }, "duration": "5h 45m", "stops": 0, "price": 355, "class": "economy", "seatsLeft": 12, "baggage": "2x 23kg" },
+      { "id": "bom-amm-2", "airline": "Emirates", "airlineCode": "EK", "flightNumber": "EK501", "departure": { "city": "Mumbai", "code": "BOM", "time": "04:15" }, "arrival": { "city": "Amman", "code": "AMM", "time": "10:30" }, "duration": "8h 15m", "stops": 1, "stopDetails": "Dubai (DXB)", "price": 335, "class": "economy", "baggage": "2x 23kg" }
+    ],
+    "BOM-DPS": [
+      { "id": "bom-dps-1", "airline": "IndiGo", "airlineCode": "6E", "flightNumber": "6E1065", "departure": { "city": "Mumbai", "code": "BOM", "time": "05:45" }, "arrival": { "city": "Denpasar", "code": "DPS", "time": "17:00" }, "duration": "9h 15m", "stops": 0, "price": 365, "class": "economy", "seatsLeft": 9, "baggage": "1x 15kg" },
+      { "id": "bom-dps-2", "airline": "Singapore Airlines", "airlineCode": "SQ", "flightNumber": "SQ423", "departure": { "city": "Mumbai", "code": "BOM", "time": "01:15" }, "arrival": { "city": "Denpasar", "code": "DPS", "time": "15:30" }, "duration": "10h 15m", "stops": 1, "stopDetails": "Singapore (SIN)", "price": 510, "class": "economy", "seatsLeft": 7, "baggage": "2x 23kg" }
+    ],
+    "GOI-CAI": [
+      { "id": "goi-cai-1", "airline": "Emirates", "airlineCode": "EK", "flightNumber": "EK529", "departure": { "city": "Goa", "code": "GOI", "time": "05:30" }, "arrival": { "city": "Cairo", "code": "CAI", "time": "13:45" }, "duration": "10h 15m", "stops": 1, "stopDetails": "Dubai (DXB)", "price": 425, "class": "economy", "seatsLeft": 8, "baggage": "2x 23kg" },
+      { "id": "goi-cai-2", "airline": "Qatar Airways", "airlineCode": "QR", "flightNumber": "QR579", "departure": { "city": "Goa", "code": "GOI", "time": "03:15" }, "arrival": { "city": "Cairo", "code": "CAI", "time": "12:30" }, "duration": "11h 15m", "stops": 1, "stopDetails": "Doha (DOH)", "price": 395, "class": "economy", "baggage": "2x 30kg" }
+    ],
+    "GOI-AMM": [
+      { "id": "goi-amm-1", "airline": "Emirates", "airlineCode": "EK", "flightNumber": "EK529", "departure": { "city": "Goa", "code": "GOI", "time": "05:30" }, "arrival": { "city": "Amman", "code": "AMM", "time": "12:45" }, "duration": "9h 15m", "stops": 1, "stopDetails": "Dubai (DXB)", "price": 385, "class": "economy", "seatsLeft": 10, "baggage": "2x 23kg" },
+      { "id": "goi-amm-2", "airline": "Qatar Airways", "airlineCode": "QR", "flightNumber": "QR579", "departure": { "city": "Goa", "code": "GOI", "time": "03:15" }, "arrival": { "city": "Amman", "code": "AMM", "time": "11:30" }, "duration": "10h 15m", "stops": 1, "stopDetails": "Doha (DOH)", "price": 365, "class": "economy", "baggage": "2x 30kg" }
+    ],
+    "GOI-DPS": [
+      { "id": "goi-dps-1", "airline": "IndiGo", "airlineCode": "6E", "flightNumber": "6E1245", "departure": { "city": "Goa", "code": "GOI", "time": "07:00" }, "arrival": { "city": "Denpasar", "code": "DPS", "time": "17:15" }, "duration": "8h 15m", "stops": 0, "price": 345, "class": "economy", "seatsLeft": 12, "baggage": "1x 15kg" },
+      { "id": "goi-dps-2", "airline": "Singapore Airlines", "airlineCode": "SQ", "flightNumber": "SQ465", "departure": { "city": "Goa", "code": "GOI", "time": "02:30" }, "arrival": { "city": "Denpasar", "code": "DPS", "time": "16:45" }, "duration": "10h 15m", "stops": 1, "stopDetails": "Singapore (SIN)", "price": 495, "class": "economy", "seatsLeft": 6, "baggage": "2x 23kg" }
+    ]
+  }
+}

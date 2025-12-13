@@ -1,0 +1,247 @@
+{
+  "tours": [
+    {
+      "id": "egypt-1",
+      "title": "Pyramids & Nile Adventure",
+      "destination": "egypt",
+      "duration": "8 days",
+      "durationDays": 8,
+      "price": 1899,
+      "currency": "USD",
+      "highlights": ["Giza Pyramids & Sphinx", "Luxor Temple by night", "Nile River cruise", "Valley of the Kings"],
+      "departureDates": [
+        { "id": "egypt-1-d1", "date": "2025-01-15", "endDate": "2025-01-22", "spotsLeft": 6 },
+        { "id": "egypt-1-d2", "date": "2025-02-12", "endDate": "2025-02-19", "spotsLeft": 10 },
+        { "id": "egypt-1-d3", "date": "2025-03-05", "endDate": "2025-03-12", "spotsLeft": 14 },
+        { "id": "egypt-1-d4", "date": "2025-04-02", "endDate": "2025-04-09", "spotsLeft": 16 }
+      ],
+      "itinerary": [
+        { "day": 1, "title": "Arrival in Cairo", "description": "Airport transfer, hotel check-in, welcome dinner." },
+        { "day": 2, "title": "Giza Pyramids", "description": "Full day at the Great Pyramids, Sphinx, and Solar Boat Museum." },
+        { "day": 3, "title": "Egyptian Museum", "description": "Morning at museum, afternoon flight to Luxor." },
+        { "day": 4, "title": "Luxor East Bank", "description": "Karnak Temple and Luxor Temple visit." },
+        { "day": 5, "title": "Valley of the Kings", "description": "West Bank including Valley of the Kings." },
+        { "day": 6, "title": "Nile Cruise", "description": "Scenic Nile felucca sailing." },
+        { "day": 7, "title": "Aswan", "description": "Philae Temple and Aswan High Dam." },
+        { "day": 8, "title": "Departure", "description": "Airport transfer." }
+      ],
+      "included": ["7 nights accommodation", "Daily breakfast & 4 dinners", "All entrance fees", "Expert guide", "Airport transfers", "Domestic flights"],
+      "groupSize": "Max 16",
+      "rating": 4.8,
+      "departureCity": "Cairo",
+      "departureAirport": "CAI"
+    },
+    {
+      "id": "egypt-2",
+      "title": "Cairo & Alexandria Explorer",
+      "destination": "egypt",
+      "duration": "6 days",
+      "durationDays": 6,
+      "price": 1299,
+      "currency": "USD",
+      "highlights": ["Pyramids of Giza", "Alexandria Library", "Khan el-Khalili Bazaar", "Catacombs"],
+      "departureDates": [
+        { "id": "egypt-2-d1", "date": "2025-01-20", "endDate": "2025-01-25", "spotsLeft": 8 },
+        { "id": "egypt-2-d2", "date": "2025-02-05", "endDate": "2025-02-10", "spotsLeft": 12 },
+        { "id": "egypt-2-d3", "date": "2025-03-15", "endDate": "2025-03-20", "spotsLeft": 10 }
+      ],
+      "itinerary": [
+        { "day": 1, "title": "Cairo Arrival", "description": "Welcome and orientation." },
+        { "day": 2, "title": "Pyramids Day", "description": "Full day at Giza plateau." },
+        { "day": 3, "title": "Old Cairo", "description": "Coptic Cairo and Khan el-Khalili." },
+        { "day": 4, "title": "Alexandria", "description": "Day trip to Alexandria." },
+        { "day": 5, "title": "Memphis & Saqqara", "description": "Ancient capitals tour." },
+        { "day": 6, "title": "Departure", "description": "Airport transfer." }
+      ],
+      "included": ["5 nights accommodation", "Daily breakfast", "All entrance fees", "Licensed guide", "Transport"],
+      "groupSize": "Max 12",
+      "rating": 4.6,
+      "departureCity": "Cairo",
+      "departureAirport": "CAI"
+    },
+    {
+      "id": "egypt-3",
+      "title": "Red Sea & Desert Safari",
+      "destination": "egypt",
+      "duration": "8 days",
+      "durationDays": 8,
+      "price": 1699,
+      "currency": "USD",
+      "highlights": ["Hurghada beaches", "Desert quad biking", "Snorkeling", "Bedouin camp"],
+      "departureDates": [
+        { "id": "egypt-3-d1", "date": "2025-02-01", "endDate": "2025-02-08", "spotsLeft": 15 },
+        { "id": "egypt-3-d2", "date": "2025-03-10", "endDate": "2025-03-17", "spotsLeft": 18 },
+        { "id": "egypt-3-d3", "date": "2025-04-15", "endDate": "2025-04-22", "spotsLeft": 20 }
+      ],
+      "itinerary": [
+        { "day": 1, "title": "Arrival Hurghada", "description": "Resort check-in." },
+        { "day": 2, "title": "Snorkeling Trip", "description": "Giftun Island." },
+        { "day": 3, "title": "Desert Safari", "description": "Quad biking adventure." },
+        { "day": 4, "title": "Free Day", "description": "Beach or optional diving." },
+        { "day": 5, "title": "Luxor Day Trip", "description": "Valley of the Kings." },
+        { "day": 6, "title": "Dolphin House", "description": "Snorkeling trip." },
+        { "day": 7, "title": "Sunset Desert", "description": "Stargazing dinner." },
+        { "day": 8, "title": "Departure", "description": "Airport transfer." }
+      ],
+      "included": ["7 nights resort", "All meals", "Snorkel gear", "Desert safari", "Transfers"],
+      "groupSize": "Max 20",
+      "rating": 4.7,
+      "departureCity": "Hurghada",
+      "departureAirport": "HRG"
+    },
+    {
+      "id": "jordan-1",
+      "title": "Petra & Wadi Rum Discovery",
+      "destination": "jordan",
+      "duration": "7 days",
+      "durationDays": 7,
+      "price": 1799,
+      "currency": "USD",
+      "highlights": ["Petra by candlelight", "Wadi Rum desert camp", "Dead Sea floating", "Amman city tour"],
+      "departureDates": [
+        { "id": "jordan-1-d1", "date": "2025-01-20", "endDate": "2025-01-26", "spotsLeft": 8 },
+        { "id": "jordan-1-d2", "date": "2025-02-15", "endDate": "2025-02-21", "spotsLeft": 12 },
+        { "id": "jordan-1-d3", "date": "2025-03-20", "endDate": "2025-03-26", "spotsLeft": 14 }
+      ],
+      "itinerary": [
+        { "day": 1, "title": "Amman Arrival", "description": "Hotel check-in and orientation." },
+        { "day": 2, "title": "Amman & Jerash", "description": "Citadel and ancient Jerash." },
+        { "day": 3, "title": "Dead Sea", "description": "Float and spa." },
+        { "day": 4, "title": "Petra", "description": "Full day exploring." },
+        { "day": 5, "title": "Petra by Night", "description": "Candlelight experience." },
+        { "day": 6, "title": "Wadi Rum", "description": "4x4 safari and camp." },
+        { "day": 7, "title": "Departure", "description": "Sunrise and transfer." }
+      ],
+      "included": ["6 nights accommodation", "Breakfast & 3 dinners", "Petra 2-day pass", "Wadi Rum jeep tour", "Dead Sea access", "Transfers"],
+      "groupSize": "Max 14",
+      "rating": 4.9,
+      "departureCity": "Amman",
+      "departureAirport": "AMM"
+    },
+    {
+      "id": "jordan-2",
+      "title": "Biblical Jordan Journey",
+      "destination": "jordan",
+      "duration": "6 days",
+      "durationDays": 6,
+      "price": 1499,
+      "currency": "USD",
+      "highlights": ["Mount Nebo", "Baptism Site", "Madaba mosaics", "Petra Treasury"],
+      "departureDates": [
+        { "id": "jordan-2-d1", "date": "2025-02-10", "endDate": "2025-02-15", "spotsLeft": 10 },
+        { "id": "jordan-2-d2", "date": "2025-03-08", "endDate": "2025-03-13", "spotsLeft": 12 },
+        { "id": "jordan-2-d3", "date": "2025-04-05", "endDate": "2025-04-10", "spotsLeft": 8 }
+      ],
+      "itinerary": [
+        { "day": 1, "title": "Amman Arrival", "description": "Welcome dinner." },
+        { "day": 2, "title": "Biblical Sites", "description": "Mount Nebo and Madaba." },
+        { "day": 3, "title": "Kings Highway", "description": "Kerak Castle to Petra." },
+        { "day": 4, "title": "Petra Full Day", "description": "Complete exploration." },
+        { "day": 5, "title": "Dead Sea", "description": "Relaxation day." },
+        { "day": 6, "title": "Departure", "description": "Airport transfer." }
+      ],
+      "included": ["5 nights hotels", "Daily breakfast", "Expert guide", "All entrance fees", "Private transport"],
+      "groupSize": "Max 12",
+      "rating": 4.7,
+      "departureCity": "Amman",
+      "departureAirport": "AMM"
+    },
+    {
+      "id": "bali-1",
+      "title": "Bali Temple & Rice Terrace",
+      "destination": "bali",
+      "duration": "8 days",
+      "durationDays": 8,
+      "price": 1599,
+      "currency": "USD",
+      "highlights": ["Tegallalang Rice Terraces", "Uluwatu Temple sunset", "Ubud Art Market", "Mount Batur sunrise"],
+      "departureDates": [
+        { "id": "bali-1-d1", "date": "2025-01-25", "endDate": "2025-02-01", "spotsLeft": 6 },
+        { "id": "bali-1-d2", "date": "2025-02-20", "endDate": "2025-02-27", "spotsLeft": 8 },
+        { "id": "bali-1-d3", "date": "2025-03-15", "endDate": "2025-03-22", "spotsLeft": 10 }
+      ],
+      "itinerary": [
+        { "day": 1, "title": "Arrival Bali", "description": "Transfer to Ubud." },
+        { "day": 2, "title": "Ubud Exploration", "description": "Monkey Forest and palace." },
+        { "day": 3, "title": "Rice Terraces", "description": "Tegallalang and coffee." },
+        { "day": 4, "title": "Mount Batur", "description": "Sunrise trek." },
+        { "day": 5, "title": "Water Temples", "description": "Tirta Empul." },
+        { "day": 6, "title": "South Bali", "description": "Transfer to Seminyak." },
+        { "day": 7, "title": "Uluwatu", "description": "Temple and Kecak dance." },
+        { "day": 8, "title": "Departure", "description": "Beach and transfer." }
+      ],
+      "included": ["7 nights boutique hotels", "Daily breakfast", "Private driver", "All entrance fees", "Mount Batur trek", "Transfers"],
+      "groupSize": "Max 10",
+      "rating": 4.8,
+      "departureCity": "Denpasar",
+      "departureAirport": "DPS"
+    },
+    {
+      "id": "bali-2",
+      "title": "Bali Wellness Retreat",
+      "destination": "bali",
+      "duration": "7 days",
+      "durationDays": 7,
+      "price": 1899,
+      "currency": "USD",
+      "highlights": ["Luxury spa treatments", "Yoga sessions", "Nusa Penida day trip", "Tanah Lot sunset"],
+      "departureDates": [
+        { "id": "bali-2-d1", "date": "2025-02-10", "endDate": "2025-02-16", "spotsLeft": 4 },
+        { "id": "bali-2-d2", "date": "2025-03-10", "endDate": "2025-03-16", "spotsLeft": 6 },
+        { "id": "bali-2-d3", "date": "2025-04-07", "endDate": "2025-04-13", "spotsLeft": 8 }
+      ],
+      "itinerary": [
+        { "day": 1, "title": "Arrival", "description": "Welcome massage." },
+        { "day": 2, "title": "Wellness Day", "description": "Yoga and spa." },
+        { "day": 3, "title": "Nusa Penida", "description": "Island hopping." },
+        { "day": 4, "title": "Cultural Day", "description": "Cooking class." },
+        { "day": 5, "title": "Free Day", "description": "Optional activities." },
+        { "day": 6, "title": "Tanah Lot", "description": "Sunset and farewell." },
+        { "day": 7, "title": "Departure", "description": "Morning meditation." }
+      ],
+      "included": ["6 nights wellness resort", "All meals", "Daily yoga", "3 spa treatments", "Nusa Penida trip", "Cooking class"],
+      "groupSize": "Max 8",
+      "rating": 4.9,
+      "departureCity": "Denpasar",
+      "departureAirport": "DPS"
+    },
+    {
+      "id": "bali-3",
+      "title": "Adventure Bali",
+      "destination": "bali",
+      "duration": "7 days",
+      "durationDays": 7,
+      "price": 1449,
+      "currency": "USD",
+      "highlights": ["White water rafting", "Jungle swing", "Waterfall trekking", "Scuba diving intro"],
+      "departureDates": [
+        { "id": "bali-3-d1", "date": "2025-01-30", "endDate": "2025-02-05", "spotsLeft": 10 },
+        { "id": "bali-3-d2", "date": "2025-03-05", "endDate": "2025-03-11", "spotsLeft": 12 },
+        { "id": "bali-3-d3", "date": "2025-04-10", "endDate": "2025-04-16", "spotsLeft": 12 }
+      ],
+      "itinerary": [
+        { "day": 1, "title": "Arrival", "description": "Transfer to Ubud." },
+        { "day": 2, "title": "Rafting Day", "description": "Ayung River." },
+        { "day": 3, "title": "Waterfall Trek", "description": "Sekumpul and swing." },
+        { "day": 4, "title": "Cycling Tour", "description": "Villages and rice fields." },
+        { "day": 5, "title": "Beach Transfer", "description": "Surfing lesson." },
+        { "day": 6, "title": "Diving Day", "description": "Discover scuba." },
+        { "day": 7, "title": "Departure", "description": "Beach and transfer." }
+      ],
+      "included": ["6 nights accommodation", "Daily breakfast", "All activities", "Equipment", "Licensed guides", "Transfers"],
+      "groupSize": "Max 12",
+      "rating": 4.7,
+      "departureCity": "Denpasar",
+      "departureAirport": "DPS"
+    }
+  ],
+  "departureCities": [
+    { "code": "DXB", "city": "Dubai", "country": "UAE", "countryCode": "AE" },
+    { "code": "DEL", "city": "Delhi", "country": "India", "countryCode": "IN" },
+    { "code": "BOM", "city": "Mumbai", "country": "India", "countryCode": "IN" },
+    { "code": "GOI", "city": "Goa", "country": "India", "countryCode": "IN" },
+    { "code": "ISB", "city": "Islamabad", "country": "Pakistan", "countryCode": "PK" },
+    { "code": "KHI", "city": "Karachi", "country": "Pakistan", "countryCode": "PK" },
+    { "code": "LHE", "city": "Lahore", "country": "Pakistan", "countryCode": "PK" }
+  ]
+}

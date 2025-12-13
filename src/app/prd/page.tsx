@@ -46,16 +46,13 @@ export default function PRDPage() {
             <strong>Egypt, Jordan, and Bali</strong> using a combination of conversation + basic custom UI components.
           </p>
           <p>
-            The chatbot should also showcase the ability to run on <Highlight>multiple LLMs</Highlight> (e.g., GPT-4.1 + Llama3/DeepSeek V3)
+            The chatbot should also showcase the ability to run on <Highlight>multiple LLMs</Highlight> (e.g., GPT-4o-mini + Llama3/DeepSeek V3)
             and compare their behavior using a small evaluation script.
           </p>
           <p>
             The final output must be <strong>web-accessible</strong>, with a <strong>checkout modal</strong> simulation
             to demonstrate a booking flow.
           </p>
-          <InfoBox>
-            This is <em>not</em> production and should fit <strong>maximum ~3 days part-time effort</strong>.
-          </InfoBox>
         </Section>
 
         {/* Section 2 */}
@@ -105,10 +102,10 @@ export default function PRDPage() {
             <p>User can switch between:</p>
             <div className="flex gap-3 my-4">
               <span className="px-3 py-1.5 rounded-lg bg-emerald-500/10 text-emerald-400 text-sm border border-emerald-500/20">
-                Model A: GPT-4.1
+                Model A: GPT-4o-mini
               </span>
               <span className="px-3 py-1.5 rounded-lg bg-blue-500/10 text-blue-400 text-sm border border-blue-500/20">
-                Model B: Llama 3 / DeepSeek V3
+                Model B: DeepSeek V3
               </span>
             </div>
             <p>This showcases the assignment requirement of <Highlight>LLM-agnostic tool design</Highlight>.</p>
